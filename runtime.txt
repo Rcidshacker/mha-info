@@ -1,0 +1,2 @@
+# runtime.txt - Specifies Python version for Heroku/Railway
+python-3.9.18
